@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head Tags Section -->
+  <head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Name Of Website -->
+    <title>Kerri</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- WebSite Icon -->
+    <link rel="shortcut icon" href="./images/icons/camera.png" />
+    <!-- Font Awsome -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/normlize.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Files -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- our css file -->
+    <link rel="stylesheet" href="./css/index.css" />
+  </head>
+
+  <body data-bs-spy="scroll" data-bs-target="#navbar-example">
+    <!-- Header Section -->
+    <header id="home">
+      <!-- Nav Bar -->
+      <nav
+        class="navbar navbar-expand-lg bg-body-tertiary position-absolute top-0 end-0 z-3 w-100"
+      >
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="#">Kerri</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-bold">
+              <li class="nav-item">
+                <a
+                  class="nav-link active ps-0 pe-0"
+                  aria-current="page"
+                  href="#home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about ">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#clients">Clients</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#works">Works</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#blogs">Blogs</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- Home Section -->
+      <section
+        class="home-section min-vh-100 d-flex justify-content-center align-items-center text-white position-relative"
+      >
+        <div class="container text-center">
+          <span class="fs-1">Welcome</span>
+          <h1 class="display-4">
+            I'm
+            <span id="element"></span>
+          </h1>
+          <p class="col-auto col-md-5 mx-auto opacity-50">
+            It is a long established fact that a reader will be of a page when
+            established fact looking at its layout.
+          </p>
+          <button
+            class="btn btn-outline-light ps-5 pe-5 pt-3 pb-3 mt-2 rounded-pill fw-bold"
+          >
+            Download Cv
+          </button>
+          <div
+            class="icon position-absolute bg-white text-black p-2 top-50 start-0 rounded-end"
+          >
+            <i class="fa-solid fa-gear fa-spin"></i>
+          </div>
+          <button
+            class="span0 btn btn-outline-light position-absolute bottom-0 start-50 pb-5 pt-5 pe-4 border border-3 p-2 rounded-pill position-relative mb-4"
+          ></button>
+        </div>
+      </section>
+    </header>
+    <!-- Main Sections -->
+    <main>
+      <!-- About Section -->
+      <section id="about" class="section about-section" id="about">
+        <div class="container row">
+          <div class="col-12 col-md-6">
+            <img src="./images/about/about.jpg" alt="about" />
+          </div>
+          <div class="about-text mt-5 mt-md-0 col-12 col-md-6">
+            <h3 class="fw-bold">About Me</h3>
+            <p class="h4">
+              Hello! <span class="text-danger">I'M Kerri Deo.</span>
+            </p>
+            <p class="text-muted">
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+            <p class="text-muted">
+              The point of using Lorem Ipsum is that it has a more-or-less
+              normal distribution of letters, as opposed to using 'Content here,
+              content here', making it look like readable English.
+            </p>
+            <p class="text-muted">
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration in some form, by
+              injected humour, or randomised words which don't look even
+              slightly believable.
+            </p>
+            <div class="about-icons">
+              <a class="border border-1 p-3 fs-3 rounded-circle" href=""
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a class="border border-1 p-3 fs-3 rounded-circle" href=""
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+              <a class="border border-1 p-3 fs-3 rounded-circle" href=""
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a class="border border-1 p-3 fs-3 rounded-circle" href=""
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Clients Section -->
+      <section class="section clients-section" id="clients">
+        <div class="container">
+          <header>
+            <div class="text text-center">
+              <h2 class="fw-bold">Our Clients</h2>
+              <p class="col-auto col-md-3 mx-auto text-muted">
+                It is a long established fact that a reader will be of a page
+                when established fact looking at its layout.
+              </p>
+            </div>
+          </header>
+          <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="my-3 carousel-item active text-center">
+                <span class="fs-2 text-danger"
+                  ><i class="fa-solid fa-quote-left"></i
+                ></span>
+                <img
+                  src="./images/blogs/testi-1.jpg"
+                  class="d-block rounded-circle mx-auto"
+                  alt="test1"
+                />
+                <p class="my-3 col-auto col-md-6 fw-bold mx-auto text-muted">
+                  "The point of using Lorem Ipsum is that it has a more-or-less
+                  normal distribution of letters, as opposed to using 'Content
+                  here."
+                </p>
+              </div>
+              <div class="my-3 carousel-item text-center">
+                <span class="fs-2 text-danger"
+                  ><i class="fa-solid fa-quote-left"></i
+                ></span>
+                <img
+                  src="./images/blogs/testi-2.jpg"
+                  class="d-block rounded-circle mx-auto"
+                  alt="test2"
+                />
+                <p class="my-3 col-auto col-md-6 fw-bold mx-auto text-muted">
+                  "The point of using Lorem Ipsum is that it has a more-or-less
+                  normal distribution of letters, as opposed to using 'Content
+                  here."
+                </p>
+              </div>
+              <div class="my-3 carousel-item text-center">
+                <span class="fs-2 text-danger"
+                  ><i class="fa-solid fa-quote-left"></i
+                ></span>
+                <img
+                  src="./images/blogs/testi-3.jpg"
+                  class="d-block rounded-circle mx-auto"
+                  alt="test3"
+                />
+                <p class="my-3 col-auto col-md-6 fw-bold mx-auto text-muted">
+                  "The point of using Lorem Ipsum is that it has a more-or-less
+                  normal distribution of letters, as opposed to using 'Content
+                  here."
+                </p>
+              </div>
+            </div>
+            <div class="carousel-indicators mt-3 position-static">
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Works Section -->
+      <section class="section mt-5 works-section" id="works">
+        <div class="container">
+          <header>
+            <div class="text text-center">
+              <h2 class="fw-bold">Our Works</h2>
+              <p class="col-auto col-md-3 mx-auto text-muted">
+                It is a long established fact that a reader will be of a page
+                when established fact looking at its layout.
+              </p>
+            </div>
+          </header>
+          <div class="tabs mt-3">
+            <ul
+              class="nav nav-pills mb-4 justify-content-center"
+              id="pills-tab"
+              role="tablist"
+            >
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active text-black fw-bold"
+                  id="pills-home-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-home"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-home"
+                  aria-selected="true"
+                >
+                  Home
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link text-black fw-bold"
+                  id="pills-profile-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-profile"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-profile"
+                  aria-selected="false"
+                >
+                  Profile
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link text-black fw-bold"
+                  id="pills-contact-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-contact"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-contact"
+                  aria-selected="false"
+                >
+                  Contact
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content" id="pills-tabContent">
+              <div
+                class="tab-pane fade show active"
+                id="pills-home"
+                role="tabpanel"
+                aria-labelledby="pills-home-tab"
+                tabindex="0"
+              >
+                <div
+                  class="photos row cols-1 row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 pb-3"
+                >
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/1.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal2"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/2.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal3"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/3.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal4"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/4.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal5"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/5.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal6"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/6.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-profile"
+                role="tabpanel"
+                aria-labelledby="pills-profile-tab"
+                tabindex="0"
+              >
+                <div
+                  class="photos row cols-1 row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 pb-3"
+                >
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/1.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal2"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/2.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal3"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/3.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-contact"
+                role="tabpanel"
+                aria-labelledby="pills-contact-tab"
+                tabindex="0"
+              >
+                <div
+                  class="photos row cols-1 row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 pb-3"
+                >
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/1.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal2"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/2.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="item"
+                    data-bs-toggle="modal"
+                    data-bs-target="#exampleModal3"
+                  >
+                    <div class="inner position-relative">
+                      <img src="./images/protfolio/3.jpg" alt="protfolio" />
+                      <p
+                        class="position-absolute w-100 text-light top-0 h-100 fs-1 d-flex justify-content-center align-items-center bg-dark bg-opacity-50"
+                      >
+                        Image Description
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Blogs Section -->
+      <section class="section mt-5 blogs-section" id="blogs">
+        <div class="container">
+          <header>
+            <div class="text text-center">
+              <h2 class="fw-bold">Our Blogs</h2>
+              <p class="col-auto col-md-3 mx-auto text-muted">
+                It is a long established fact that a reader will be of a page
+                when established fact looking at its layout.
+              </p>
+            </div>
+          </header>
+          <div
+            class="row row-cols-1 row-cols-md-2 row-cols-lg-3 mx-auto g-4 mt-3"
+          >
+            <div>
+              <div class="card">
+                <img
+                  src="./images/blogs/blog-1.jpg"
+                  class="card-img-top p-2"
+                  alt="Blog"
+                />
+                <div class="card-body ps-4">
+                  <h4 class="card-title fw-bold fs-5">
+                    There are many variations
+                  </h4>
+                  <p class="card-title">
+                    11 March 2018
+                    <span class="text-danger fw-bold">By Kerri</span>
+                  </p>
+                  <p class="card-text text-muted">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn fw-bold text-muted ps-3"
+                    >Read More...</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="card">
+                <img
+                  src="./images/blogs/blog-2.jpg"
+                  class="card-img-top p-2"
+                  alt="Blog"
+                />
+                <div class="card-body ps-4">
+                  <h4 class="card-title fw-bold fs-5">
+                    There are many variations
+                  </h4>
+                  <p class="card-title">
+                    11 March 2018
+                    <span class="text-danger fw-bold">By Kerri</span>
+                  </p>
+                  <p class="card-text text-muted">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn fw-bold text-muted ps-3"
+                    >Read More...</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="card">
+                <img
+                  src="./images/blogs/blog-3.jpg"
+                  class="card-img-top p-2"
+                  alt="Blog"
+                />
+                <div class="card-body ps-4">
+                  <h4 class="card-title fw-bold fs-5">
+                    There are many variations
+                  </h4>
+                  <p class="card-title">
+                    11 March 2018
+                    <span class="text-danger fw-bold">By Kerri</span>
+                  </p>
+                  <p class="card-text text-muted">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                  <a href="#" class="btn fw-bold text-muted ps-3"
+                    >Read More...</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Contact Section -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <header>
+            <div class="text text-center">
+              <h2 class="fw-bold">
+                Contact <span class="text-danger">Us</span>
+              </h2>
+            </div>
+          </header>
+          <div class="row g-4 pt-3">
+            <div class="col-12 col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                name=""
+                id=""
+                placeholder="Enter Your First Name"
+              />
+            </div>
+            <div class="col-12 col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                name=""
+                id=""
+                placeholder="Enter Your Last Name"
+              />
+            </div>
+            <div class="cols-12">
+              <input
+                type="text"
+                class="form-control"
+                name=""
+                id=""
+                placeholder="Enter Your Last Name"
+              />
+            </div>
+          </div>
+          <div class="pt-4">
+            <textarea
+              name=""
+              class="form-control"
+              id=""
+              placeholder="Enter Your Message"
+            ></textarea>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-dark">
+      <h6 class="text-center mb-0 pb-4 pt-4 fst-italic text-light">
+        All Rights Reserved © 2025
+      </h6>
+    </footer>
+    <!-- Modals -->
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg mt-5">
+        <div class="modal-content">
+          <div class="modal-body">
+            <img src="./images/protfolio/1.jpg" class="w-100" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="exampleModal2"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg mt-5">
+        <div class="modal-content">
+          <div class="modal-body">
+            <img src="./images/protfolio/2.jpg" class="w-100" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="exampleModal3"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg mt-5">
+        <div class="modal-content">
+          <div class="modal-body">
+            <img src="./images/protfolio/3.jpg" class="w-100" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="exampleModal4"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg mt-5">
+        <div class="modal-content">
+          <div class="modal-body">
+            <img src="./images/protfolio/4.jpg" class="w-100" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="exampleModal5"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg mt-5">
+        <div class="modal-content">
+          <div class="modal-body">
+            <img src="./images/protfolio/5.jpg" class="w-100" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="exampleModal6"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg mt-5">
+        <div class="modal-content">
+          <div class="modal-body">
+            <img src="./images/protfolio/6.jpg" class="w-100" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- BootStrap File js -->
+    <script src="./js/bootstrap.bundle.js"></script>
+
+    <!-- Load library from the CDN -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Setup and start animation! -->
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Youssef Attea Tawfik", "Devloper"],
+        typeSpeed: 80,
+
+        backDelay: 700,
+
+        backSpeed: 80,
+        loop: true,
+        loopCount: Infinity,
+      });
+    </script>
+  </body>
+</html>
